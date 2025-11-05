@@ -1,0 +1,35 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace BankSystem
+{
+    internal class Client
+    {
+        private string fullName { get; set; }
+        private string passport { get; set; }
+        private DateTime birthday { get; set; }
+
+
+        public string OutClient()
+        {
+            return fullName + ' ' + passport + ' ' + birthday.ToLongDateString();
+        }
+
+        public Client()
+        {
+            fullName = string.Empty;
+            passport = string.Empty;
+            birthday = DateTime.MinValue;
+        }
+
+        public Client (string fullName, string passport, DateTime birthday)
+        {
+            this.fullName = fullName;
+            this.passport = passport;
+            this.birthday = birthday;
+        }
+    }
+}
