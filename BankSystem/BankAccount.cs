@@ -76,11 +76,11 @@ namespace BankSystem
             changeStatus();
         }
 
-        public BankAccount(int accountNumber, DateTime accountCreate, Client client, double money, int depositTerm, Status status)
+        public BankAccount(int accountNumber, DateTime accountCreate, string fullName, string passport, DateTime birthday, double money, int depositTerm)
         {
             this.accountNumber = accountNumber;
             this.accountCreate = accountCreate;
-            this.client = client;
+            this.client = new Client(fullName, passport, birthday);
             this.money = money;
             this.depositTerm = depositTerm;
             changeStatus();

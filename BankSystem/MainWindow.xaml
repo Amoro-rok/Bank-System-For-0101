@@ -5,8 +5,107 @@
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         xmlns:local="clr-namespace:BankSystem"
         mc:Ignorable="d"
-        Title="MainWindow" Height="450" Width="800">
+        Title="MainWindow" Height="900" Width="800"
+        Background="Beige">
+    <Window.Resources>
+        <Style TargetType="TextBlock">
+            <Setter Property="FontFamily" Value="Comic Sans MS"/>
+            <Setter Property="FontSize" Value="20"/>
+            <Setter Property="Margin" Value="10"/>
+        </Style>
+        <Style TargetType="TextBox">
+            <Setter Property="FontFamily" Value="Comic Sans MS"/>
+            <Setter Property="FontSize" Value="20"/>
+            <Setter Property="Margin" Value="0, 10, 0, 10"/>
+        </Style>
+        <Style TargetType="Button">
+            <Setter Property="FontFamily" Value="Comic Sans MS"/>
+            <Setter Property="FontSize" Value="20"/>
+            <Setter Property="Margin" Value="10"/>
+        </Style>
+    </Window.Resources>
     <Grid>
-        
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition/>
+            <ColumnDefinition/>
+        </Grid.ColumnDefinitions>
+        <Grid Grid.Column="0">
+            <ScrollViewer>
+                <StackPanel Orientation="Vertical">
+                    <TextBlock Text="Создание счетов" FontSize="24" Margin="5"/>
+                    <Grid>
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition/>
+                            <ColumnDefinition/>
+                        </Grid.ColumnDefinitions>
+                        <Grid.RowDefinitions>
+                            <RowDefinition/>
+                            <RowDefinition/>
+                            <RowDefinition/>
+                            <RowDefinition/>
+                            <RowDefinition/>
+                            <RowDefinition/>
+                            <RowDefinition/>
+                        </Grid.RowDefinitions>
+                        <!-- Текст-->
+                        <StackPanel>
+                            <TextBlock Grid.Column="0" Grid.Row="0" Text="Номер счёта"/>
+                            <TextBlock Grid.Column="0" Grid.Row="1" Text="Имя клиента"/>
+                            <TextBlock Grid.Column="0" Grid.Row="2" Text="Номер пасспорта"/>
+                            <TextBlock Grid.Column="0" Grid.Row="3" Text="Дата рождения"/>
+                            <TextBlock Grid.Column="0" Grid.Row="4" Text="Начальная сумма"/>
+                            <TextBlock Grid.Column="0" Grid.Row="5" Text="Срок вклада"/>
+                        </StackPanel>
+
+                        <!-- Ввод данных-->
+                        <StackPanel Grid.Column="1" Orientation="Vertical" Name="InputPanel">
+                            <TextBox x:Name="EnterAccountNumber" Grid.Row="0" Grid.Column="1"/>
+                            <TextBox x:Name="EnterFullName" Grid.Row="1" Grid.Column="1"/>
+                            <TextBox x:Name="EnterPassportNumber" Grid.Row="2" Grid.Column="1"/>
+                            <DatePicker x:Name="EnterBirthday" Grid.Row="3" Grid.Column="1" Margin="0, 0, 0, 10" FontFamily="Comic Sans MS" FontSize="20" />
+                            <TextBox x:Name="EnterMoneyAmount" Grid.Row="4" Grid.Column="1"/>
+                            <TextBox x:Name="EnterDepositTerm" Grid.Row="5" Grid.Column="1"/>
+
+                        </StackPanel>
+                    </Grid>
+
+                    <Button x:Name="CreateClient1" Content="Создать клиента 1" Click="CreateClient1_Click"/>
+                    <Button x:Name="CreateClient2" Content="Создать клиента 2" Click="CreateClient2_Click"/>
+                    <Button x:Name="ShowClient1" Content="Показать клиента 1" Click="ShowClient1_Click"/>
+                    <Button x:Name="ShowClient2" Content="Показать клиента 2" Click="ShowClient2_Click"/>
+
+                    <Grid>
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition/>
+                            <ColumnDefinition/>
+                        </Grid.ColumnDefinitions>
+                        <TextBlock Text="Пополнить счёт" Grid.Column="0"/>
+                        <ListBox x:Name="ListAddClients" Grid.Column="1"/>
+                    </Grid>
+                    <TextBox x:Name="EnterClientAdd"/>
+
+                    <Grid>
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition/>
+                            <ColumnDefinition/>
+                        </Grid.ColumnDefinitions>
+                        <TextBlock Text="Снять со счёта" Grid.Column="0"/>
+                        <ListBox x:Name="ListSubClients" Grid.Column="1"/>
+                    </Grid>
+                    <TextBox x:Name="EnterClientSub"/>
+
+                    <Grid>
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition/>
+                            <ColumnDefinition/>
+                        </Grid.ColumnDefinitions>
+                        <TextBlock Text="Перевести" Grid.Column="0"/>
+                        <ListBox x:Name="ListTransferClients" Grid.Column="1"/>
+                    </Grid>
+                    <TextBox x:Name="EnterClientTransfer"/>
+                </StackPanel>
+            </ScrollViewer>
+        </Grid>
+        <TextBlock x:Name="Output" Background="White" Grid.Column="1"/>
     </Grid>
 </Window>

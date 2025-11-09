@@ -1,0 +1,15 @@
+D:\Cshworks\Classes\BankSystem\bin\Debug\BankSystem.exe.config
+D:\Cshworks\Classes\BankSystem\bin\Debug\BankSystem.exe
+D:\Cshworks\Classes\BankSystem\bin\Debug\BankSystem.pdb
+D:\Cshworks\Classes\BankSystem\obj\Debug\BankSystem.csproj.AssemblyReference.cache
+D:\Cshworks\Classes\BankSystem\obj\Debug\MainWindow.g.cs
+D:\Cshworks\Classes\BankSystem\obj\Debug\App.g.cs
+D:\Cshworks\Classes\BankSystem\obj\Debug\BankSystem_MarkupCompile.cache
+D:\Cshworks\Classes\BankSystem\obj\Debug\BankSystem_MarkupCompile.lref
+D:\Cshworks\Classes\BankSystem\obj\Debug\MainWindow.baml
+D:\Cshworks\Classes\BankSystem\obj\Debug\BankSystem.g.resources
+D:\Cshworks\Classes\BankSystem\obj\Debug\BankSystem.Properties.Resources.resources
+D:\Cshworks\Classes\BankSystem\obj\Debug\BankSystem.csproj.GenerateResource.cache
+D:\Cshworks\Classes\BankSystem\obj\Debug\BankSystem.csproj.CoreCompileInputs.cache
+D:\Cshworks\Classes\BankSystem\obj\Debug\BankSystem.exe
+D:\Cshworks\Classes\BankSystem\obj\Debug\BankSystem.pdb
