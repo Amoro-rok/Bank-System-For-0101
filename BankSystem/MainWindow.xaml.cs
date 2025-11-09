@@ -13,12 +13,15 @@ using System.Windows.Media;
 using System.Windows.Media.Imaging;
 using System.Windows.Navigation;
 using System.Windows.Shapes;
+using System.Runtime.Serialization;
+using System.Runtime.Serialization.Json;
+using System.IO;
 
 namespace BankSystem
 {
     public partial class MainWindow : Window
     {
-        private BankAccount[] accounts = { new BankAccount(), new BankAccount() };
+        private List<BankAccount> accounts = new List<BankAccount>() { new BankAccount(), new BankAccount() };
 
         public MainWindow()
         {
@@ -135,14 +138,14 @@ namespace BankSystem
                 case "Клиент 1":
                     if (!accounts[0].AddMoney(Convert.ToDouble(EnterClientAdd.Text)))
                     {
-                        MessageBox.Show("Ошибк пополнения.", Title = "Ошибка", MessageBoxButton.OK);
+                        MessageBox.Show("Ошибка пополнения.", Title = "Ошибка", MessageBoxButton.OK);
                         return;
                     }
                     break;
                 case "Клиент 2":
                     if (!accounts[1].AddMoney(Convert.ToDouble(EnterClientAdd.Text)))
                     {
-                        MessageBox.Show("Ошибк пополнения.", Title = "Ошибка", MessageBoxButton.OK);
+                        MessageBox.Show("Ошибка пополнения.", Title = "Ошибка", MessageBoxButton.OK);
                         return;
                     }
                     break;
@@ -307,6 +310,22 @@ namespace BankSystem
                 if (!Regex.IsMatch(clipboardText, @"^[А-Яа-яA-Za-z\- ]+$"))
                     e.Handled = true;
             }
+        }
+
+        private void LoadClients_Click(object sender, RoutedEventArgs e)
+        {
+            DataContractJsonSerializer jsonFormatter = new DataContractJsonSerializer(typeof(List<BankAccount>));
+            FileStream fs = new FileStream("clients.json", FileMode.Open);
+            accounts = (List<BankAccount>)jsonFormatter.ReadObject(fs);
+            fs.Close();
+        }
+
+        private void SaveClients_Click(object sender, RoutedEventArgs e)
+        {
+            DataContractJsonSerializer jsonFormatter = new DataContractJsonSerializer(typeof(List<BankAccount>));
+            FileStream fs = new FileStream("clients.json", FileMode.Create);
+            jsonFormatter.WriteObject(fs, accounts);
+            fs.Close();
         }
     }
 }

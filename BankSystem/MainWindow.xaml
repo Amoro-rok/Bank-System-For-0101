@@ -119,8 +119,9 @@
         </Grid>
         <Grid Grid.Column="1">
             <Grid.RowDefinitions>
-                <RowDefinition/>
-                <RowDefinition/>
+                <RowDefinition Height="5*"/>
+                <RowDefinition Height="5*"/>
+                <RowDefinition Height="1*"/>
             </Grid.RowDefinitions>
             <ScrollViewer Grid.Row="0">
                 <TextBlock x:Name="Output1" Background="White"/>
@@ -128,6 +129,14 @@
             <ScrollViewer Grid.Row="1">
                 <TextBlock x:Name="Output2" Background="White"/>
             </ScrollViewer>
+            <Grid Grid.Row="2">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition/>
+                    <ColumnDefinition/>
+                </Grid.ColumnDefinitions>
+                <Button x:Name="LoadFromJson" Content="Загрузить клиентов" Grid.Column="0" Click="LoadClients_Click" Tag="CO1"/>
+                <Button x:Name="SaveToJson" Content="Сохранить клиентов" Grid.Column="1" Click="SaveClients_Click" Tag="CO2"/>
+            </Grid>
         </Grid>
     </Grid>
 </Window>

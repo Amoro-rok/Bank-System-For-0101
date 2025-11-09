@@ -1,16 +1,21 @@
 ﻿using System;
 using System.Collections.Generic;
 using System.Linq;
+using System.Runtime.Serialization;
 using System.Text;
 using System.Threading.Tasks;
 
 namespace BankSystem
 {
-    internal class Client
+    [Serializable]
+    public class Client
     {
-        private string fullName { get; set; }
+        [DataMember]
+        public string fullName { get; set; }
+        [DataMember]
         public string passport { get; set; }
-        private DateTime birthday { get; set; }
+        [DataMember]
+        public DateTime birthday { get; set; }
 
 
         public string OutClient()
@@ -25,7 +30,7 @@ namespace BankSystem
             birthday = DateTime.MinValue;
         }
 
-        public Client (string fullName, string passport, DateTime birthday)
+        public Client(string fullName, string passport, DateTime birthday)
         {
             this.fullName = fullName;
             this.passport = passport;

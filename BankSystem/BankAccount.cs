@@ -1,6 +1,7 @@
 ﻿using System;
 using System.Collections.Generic;
 using System.Linq;
+using System.Runtime.Serialization;
 using System.Text;
 using System.Threading.Tasks;
 
@@ -8,14 +9,21 @@ namespace BankSystem
 {
     public enum Status { открыт, закрыт, банкрот }
 
-    internal class BankAccount
+    [Serializable]
+    public class BankAccount
     {
+        [DataMember]
         public int accountNumber { get; set; }
-        private DateTime accountCreate { get; set; }
-        private Client client { get; set; }
+        [DataMember]
+        public DateTime accountCreate { get; set; }
+        [DataMember]
+        public Client client { get; set; }
+        [DataMember]
         public double money { get; set; }
-        private int depositTerm { get; set; }
-        private Status status { get; set; }
+        [DataMember]
+        public int depositTerm { get; set; }
+        [DataMember]
+        public Status status { get; set; }
 
         private DateTime depositEnd()
         {
