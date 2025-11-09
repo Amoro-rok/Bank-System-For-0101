@@ -9,13 +9,13 @@ namespace BankSystem
     internal class Client
     {
         private string fullName { get; set; }
-        private string passport { get; set; }
+        public string passport { get; set; }
         private DateTime birthday { get; set; }
 
 
         public string OutClient()
         {
-            return fullName + ' ' + passport + ' ' + birthday.ToLongDateString();
+            return $"ФИО клиента: {this.fullName}\nНомер паспорта: {this.passport}\nДата рождения: {this.birthday.ToShortDateString()}";
         }
 
         public Client()

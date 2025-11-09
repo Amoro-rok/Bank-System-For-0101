@@ -10,10 +10,10 @@ namespace BankSystem
 
     internal class BankAccount
     {
-        private int accountNumber { get; set; }
+        public int accountNumber { get; set; }
         private DateTime accountCreate { get; set; }
         private Client client { get; set; }
-        private double money { get; set; }
+        public double money { get; set; }
         private int depositTerm { get; set; }
         private Status status { get; set; }
 
@@ -24,48 +24,75 @@ namespace BankSystem
 
         private void changeStatus()
         {
-            if (money > 0) this.status = Status.открыт;
-            else if (money == 0) this.status = Status.закрыт;
-            else this.status = Status.банкрот;
+            if (DateTime.Now > depositEnd())
+            {
+                this.status = Status.закрыт;
+            }
         }
 
-        public void AddMoney(double money)
+        public string GetPassNum()
         {
-            if (money <= 0) { return; }
+            return this.client.passport;
+        }
+
+        public bool AddMoney(double money)
+        {
+            if (this.status == Status.закрыт) return false;
             this.money += money;
+            return true;
         }
 
-        public void SubstractMoney(double money)
+        public bool SubstractMoney(double money)
         {
-            if (money <= 0 || this.money < money) return;
+            if (this.status != Status.открыт || this.money < money) return false;
             this.money -= money;
+            return true;
         }
 
-        public void Transfer(double amount, BankAccount Destination)
+        public bool ResetAccount()
+        {
+            if (this.status != Status.открыт) return false;
+            this.money = 0;
+            this.status = Status.закрыт;
+            return true;
+        }
+
+        public bool BankruptAccount()
+        {
+            if (this.status != Status.открыт) return false;
+            this.money = 0;
+            this.status = Status.банкрот;
+            return true;
+        }
+
+
+        public bool Transfer(double amount, BankAccount Destination)
         {
             if (this.status != Status.открыт || Destination.status != Status.открыт)
             {
-                return;
-            }
-
-            if (amount < this.money)
-            {
-                return;
+                return false;
             }
 
             if (this.client == Destination.client)
             {
-                return;
+                return false;
             }
 
 
-            this.money -= amount;
-            Destination.money += amount;
+            if (!this.SubstractMoney(amount)) return false;
+            Destination.AddMoney(amount);
 
             this.changeStatus();
             Destination.changeStatus();
+            return true;
         }
 
+        public string OutAccount()
+        {
+            return $"Номер счёта: {this.accountNumber}\nДата открытия счёта: {this.accountCreate}\n{this.client.OutClient()}\n" +
+                $"Количество денег: {this.money}\nСрок вклада: {this.depositTerm}\nДата закрытия счёта: {depositEnd()}\n" +
+                $"Счёт закроется через: {(int)(depositEnd()-DateTime.Now).TotalDays} дней\nСтатус счёта: {this.status}\n";
+        }
         public BankAccount()
         {
             accountNumber = 0;
