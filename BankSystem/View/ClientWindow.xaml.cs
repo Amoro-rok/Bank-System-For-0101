@@ -23,21 +23,35 @@ namespace BankSystem.View
     /// </summary>
     public partial class ClientWindow : Window
     {
+        List<BankAccount> accounts;
         BankAccount account;
         public ClientWindow()
         {
             InitializeComponent();
+            getListOfAccs();
+        }
+
+        private void getListOfAccs()
+        {
+            DataContractJsonSerializer jsonFormatter = new DataContractJsonSerializer(typeof(List<BankAccount>));
+            FileStream fs = new FileStream("clients.json", FileMode.Open);
+            accounts = (List<BankAccount>)jsonFormatter.ReadObject(fs);
+            fs.Close();
         }
 
         private BankAccount FindAcc(int id)
         {
-            DataContractJsonSerializer jsonFormatter = new DataContractJsonSerializer(typeof(List<BankAccount>));
-            FileStream fs = new FileStream("clients.json", FileMode.Open);
-            List<BankAccount> accounts = (List<BankAccount>)jsonFormatter.ReadObject(fs);
-            BankAccount acc = accounts.First(p => p.accountNumber == id);
-            if (account == null) { MessageBox.Show("Неверный номер счёта.", Title = "Ошибка", MessageBoxButton.OK); return new BankAccount(); }
-            fs.Close();
+            BankAccount acc = accounts.FirstOrDefault(p => p.accountNumber == id);
+            if (acc == null) { MessageBox.Show("Неверный номер счёта.", Title = "Ошибка", MessageBoxButton.OK); return new BankAccount(); }
             return acc;
+        }
+
+        private void Save()
+        {
+            DataContractJsonSerializer jsonFormatter = new DataContractJsonSerializer(typeof(List<BankAccount>));
+            FileStream fs = new FileStream("clients.json", FileMode.Create);
+            jsonFormatter.WriteObject(fs, accounts);
+            fs.Close();
         }
 
         private bool accfound = false;
@@ -45,6 +59,8 @@ namespace BankSystem.View
         private void accnumchanged(object sender, RoutedEventArgs e)
         {
             numchanged = true;
+
+            Save();
         }
         
         private void ShowAcc(object sender, RoutedEventArgs e)
@@ -78,7 +94,7 @@ namespace BankSystem.View
                 MessageBox.Show("Ошибка операции.", Title = "Ошибка", MessageBoxButton.OK);
                 return;
             }
-
+            Save();
         }
 
         private void MoneySubbtn_Click(object sender, RoutedEventArgs e)
@@ -93,6 +109,7 @@ namespace BankSystem.View
                 MessageBox.Show("Ошибка операции.", Title = "Ошибка", MessageBoxButton.OK);
                 return;
             }
+            Save();
         }
 
         private void Transferbtn_Click(object sender, RoutedEventArgs e)
@@ -107,11 +124,12 @@ namespace BankSystem.View
                 MessageBox.Show("Введите количество денег.", Title = "Ошибка", MessageBoxButton.OK);
                 return;
             }
-            if (account.Transfer(Convert.ToDouble(EnterAccTransferMoney.Text), FindAcc(Convert.ToInt32(EnterAccTransferNum.Text))))
+            if (!account.Transfer(Convert.ToDouble(EnterAccTransferMoney.Text), FindAcc(Convert.ToInt32(EnterAccTransferNum.Text))))
             {
                 MessageBox.Show("Ошибка перевода.", Title = "Ошибка", MessageBoxButton.OK);
                 return;
             }
+            Save();
         }
     }
 }

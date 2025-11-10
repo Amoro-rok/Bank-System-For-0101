@@ -7,16 +7,16 @@
       "RelativeMoniker": "D:0:0:{DD7C803B-57F6-448B-AD36-61834310B36E}|BankSystem.csproj|solutionrelative:view\\clientwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{DD7C803B-57F6-448B-AD36-61834310B36E}|BankSystem.csproj|d:\\csh\\bank-system-for-0101\\banksystem\\clients.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{DD7C803B-57F6-448B-AD36-61834310B36E}|BankSystem.csproj|solutionrelative:clients.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{DD7C803B-57F6-448B-AD36-61834310B36E}|BankSystem.csproj|d:\\csh\\bank-system-for-0101\\banksystem\\view\\clientwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "AbsoluteMoniker": "D:0:0:{DD7C803B-57F6-448B-AD36-61834310B36E}|BankSystem.csproj|D:\\CSH\\Bank-System-For-0101\\BankSystem\\view\\clientwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
       "RelativeMoniker": "D:0:0:{DD7C803B-57F6-448B-AD36-61834310B36E}|BankSystem.csproj|solutionrelative:view\\clientwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{DD7C803B-57F6-448B-AD36-61834310B36E}|BankSystem.csproj|D:\\CSH\\Bank-System-For-0101\\BankSystem\\view\\codefile1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{DD7C803B-57F6-448B-AD36-61834310B36E}|BankSystem.csproj|solutionrelative:view\\codefile1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD7C803B-57F6-448B-AD36-61834310B36E}|BankSystem.csproj|D:\\CSH\\Bank-System-For-0101\\BankSystem\\clients.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{DD7C803B-57F6-448B-AD36-61834310B36E}|BankSystem.csproj|solutionrelative:clients.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\CSH\\Bank-System-For-0101\\BankSystem\\Client.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -27,7 +27,7 @@
       "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:BankAccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{DD7C803B-57F6-448B-AD36-61834310B36E}|BankSystem.csproj|d:\\csh\\bank-system-for-0101\\banksystem\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{DD7C803B-57F6-448B-AD36-61834310B36E}|BankSystem.csproj|D:\\CSH\\Bank-System-For-0101\\BankSystem\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{DD7C803B-57F6-448B-AD36-61834310B36E}|BankSystem.csproj|solutionrelative:mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
@@ -46,20 +46,20 @@
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 3,
               "Title": "clients.json",
               "DocumentMoniker": "D:\\CSH\\Bank-System-For-0101\\BankSystem\\clients.json",
               "RelativeDocumentMoniker": "clients.json",
               "ToolTip": "D:\\CSH\\Bank-System-For-0101\\BankSystem\\clients.json",
               "RelativeToolTip": "clients.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAABHAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAABGAQAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
               "WhenOpened": "2025-11-10T02:39:22.764Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 1,
               "Title": "ClientWindow.xaml",
               "DocumentMoniker": "D:\\CSH\\Bank-System-For-0101\\BankSystem\\View\\ClientWindow.xaml",
               "RelativeDocumentMoniker": "View\\ClientWindow.xaml",
@@ -77,20 +77,20 @@
               "RelativeDocumentMoniker": "View\\ClientWindow.xaml.cs",
               "ToolTip": "D:\\CSH\\Bank-System-For-0101\\BankSystem\\View\\ClientWindow.xaml.cs",
               "RelativeToolTip": "View\\ClientWindow.xaml.cs",
-              "ViewState": "AgIAABsAAAAAAAAAAAAswCUAAAA3AAAAAAAAAA==",
+              "ViewState": "AgIAAGMAAAAAAAAAAAA9wH4AAAARAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-11-10T02:28:01.431Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 2,
               "Title": "CodeFile1.cs",
               "DocumentMoniker": "D:\\CSH\\Bank-System-For-0101\\BankSystem\\View\\CodeFile1.cs",
               "RelativeDocumentMoniker": "View\\CodeFile1.cs",
               "ToolTip": "D:\\CSH\\Bank-System-For-0101\\BankSystem\\View\\CodeFile1.cs",
               "RelativeToolTip": "View\\CodeFile1.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAACAAAAAAAAAA==",
+              "ViewState": "AgIAAB0BAAAAAAAAAAAAAD0BAAAXAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-11-10T00:05:47.06Z",
               "EditorCaption": ""
@@ -126,8 +126,7 @@
               "ToolTip": "D:\\CSH\\Bank-System-For-0101\\BankSystem\\MainWindow.xaml",
               "RelativeToolTip": "MainWindow.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2025-10-28T11:44:48.131Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-28T11:44:48.131Z"
             },
             {
               "$type": "Document",
@@ -139,8 +138,7 @@
               "RelativeToolTip": "MainWindow.xaml.cs",
               "ViewState": "AgIAAAwAAAAAAAAAAAAqwB4AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-28T11:44:47.011Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-28T11:44:47.011Z"
             }
           ]
         }
