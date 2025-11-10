@@ -34,7 +34,7 @@ namespace BankSystem.View
             DataContractJsonSerializer jsonFormatter = new DataContractJsonSerializer(typeof(List<BankAccount>));
             FileStream fs = new FileStream("clients.json", FileMode.Open);
             List<BankAccount> accounts = (List<BankAccount>)jsonFormatter.ReadObject(fs);
-            BankAccount acc = accounts.FirstOrDefault(p => p.accountNumber == Convert.ToInt32(EnterAccNumber.Text));
+            BankAccount acc = accounts.First(p => p.accountNumber == id);
             if (account == null) { MessageBox.Show("Неверный номер счёта.", Title = "Ошибка", MessageBoxButton.OK); return new BankAccount(); }
             fs.Close();
             return acc;
@@ -49,7 +49,13 @@ namespace BankSystem.View
         
         private void ShowAcc(object sender, RoutedEventArgs e)
         {
-            if (!accfound || numchanged) { account = FindAcc(Convert.ToInt16(EnterAccNumber.Text)); numchanged = false; accfound = true; }
+            if (!accfound || numchanged) 
+            { 
+                account = FindAcc(Convert.ToInt32(EnterAccNumber.Text)); 
+                if (account == null) return;
+                numchanged = false; 
+                accfound = true; 
+            }
             
             MoneyDisplay.Text = $"Количество денег: {account.money}";
             StatusDisplay.Text = $"Статус: {account.status}";

@@ -3,24 +3,36 @@
   "WorkspaceRootPath": "D:\\CSH\\Bank-System-For-0101\\BankSystem\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{DD7C803B-57F6-448B-AD36-61834310B36E}|BankSystem.csproj|d:\\csh\\bank-system-for-0101\\banksystem\\view\\clientwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD7C803B-57F6-448B-AD36-61834310B36E}|BankSystem.csproj|solutionrelative:view\\clientwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD7C803B-57F6-448B-AD36-61834310B36E}|BankSystem.csproj|d:\\csh\\bank-system-for-0101\\banksystem\\clients.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{DD7C803B-57F6-448B-AD36-61834310B36E}|BankSystem.csproj|solutionrelative:clients.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD7C803B-57F6-448B-AD36-61834310B36E}|BankSystem.csproj|d:\\csh\\bank-system-for-0101\\banksystem\\view\\clientwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{DD7C803B-57F6-448B-AD36-61834310B36E}|BankSystem.csproj|solutionrelative:view\\clientwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD7C803B-57F6-448B-AD36-61834310B36E}|BankSystem.csproj|D:\\CSH\\Bank-System-For-0101\\BankSystem\\view\\codefile1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD7C803B-57F6-448B-AD36-61834310B36E}|BankSystem.csproj|solutionrelative:view\\codefile1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\CSH\\Bank-System-For-0101\\BankSystem\\Client.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Client.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\CSH\\Bank-System-For-0101\\BankSystem\\BankAccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:BankAccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{DD7C803B-57F6-448B-AD36-61834310B36E}|BankSystem.csproj|d:\\csh\\bank-system-for-0101\\banksystem\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{DD7C803B-57F6-448B-AD36-61834310B36E}|BankSystem.csproj|solutionrelative:mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{DD7C803B-57F6-448B-AD36-61834310B36E}|BankSystem.csproj|d:\\csh\\bank-system-for-0101\\banksystem\\view\\codefile1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{DD7C803B-57F6-448B-AD36-61834310B36E}|BankSystem.csproj|solutionrelative:view\\codefile1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{DD7C803B-57F6-448B-AD36-61834310B36E}|BankSystem.csproj|D:\\CSH\\Bank-System-For-0101\\BankSystem\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
       "RelativeMoniker": "D:0:0:{DD7C803B-57F6-448B-AD36-61834310B36E}|BankSystem.csproj|solutionrelative:mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{DD7C803B-57F6-448B-AD36-61834310B36E}|BankSystem.csproj|D:\\CSH\\Bank-System-For-0101\\BankSystem\\bankaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{DD7C803B-57F6-448B-AD36-61834310B36E}|BankSystem.csproj|solutionrelative:bankaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{DD7C803B-57F6-448B-AD36-61834310B36E}|BankSystem.csproj|D:\\CSH\\Bank-System-For-0101\\BankSystem\\client.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{DD7C803B-57F6-448B-AD36-61834310B36E}|BankSystem.csproj|solutionrelative:client.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -30,11 +42,49 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 4,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Document",
               "DocumentIndex": 1,
+              "Title": "clients.json",
+              "DocumentMoniker": "D:\\CSH\\Bank-System-For-0101\\BankSystem\\clients.json",
+              "RelativeDocumentMoniker": "clients.json",
+              "ToolTip": "D:\\CSH\\Bank-System-For-0101\\BankSystem\\clients.json",
+              "RelativeToolTip": "clients.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-10T02:39:22.764Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ClientWindow.xaml",
+              "DocumentMoniker": "D:\\CSH\\Bank-System-For-0101\\BankSystem\\View\\ClientWindow.xaml",
+              "RelativeDocumentMoniker": "View\\ClientWindow.xaml",
+              "ToolTip": "D:\\CSH\\Bank-System-For-0101\\BankSystem\\View\\ClientWindow.xaml",
+              "RelativeToolTip": "View\\ClientWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-10T02:27:51.59Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ClientWindow.xaml.cs",
+              "DocumentMoniker": "D:\\CSH\\Bank-System-For-0101\\BankSystem\\View\\ClientWindow.xaml.cs",
+              "RelativeDocumentMoniker": "View\\ClientWindow.xaml.cs",
+              "ToolTip": "D:\\CSH\\Bank-System-For-0101\\BankSystem\\View\\ClientWindow.xaml.cs",
+              "RelativeToolTip": "View\\ClientWindow.xaml.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAswCUAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T02:28:01.431Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
               "Title": "CodeFile1.cs",
               "DocumentMoniker": "D:\\CSH\\Bank-System-For-0101\\BankSystem\\View\\CodeFile1.cs",
               "RelativeDocumentMoniker": "View\\CodeFile1.cs",
@@ -47,13 +97,12 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 5,
               "Title": "BankAccount.cs",
               "DocumentMoniker": "D:\\CSH\\Bank-System-For-0101\\BankSystem\\BankAccount.cs",
               "RelativeDocumentMoniker": "BankAccount.cs",
               "ToolTip": "D:\\CSH\\Bank-System-For-0101\\BankSystem\\BankAccount.cs",
               "RelativeToolTip": "BankAccount.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAUAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-28T11:56:29.631Z"
             },
@@ -65,13 +114,12 @@
               "RelativeDocumentMoniker": "Client.cs",
               "ToolTip": "D:\\CSH\\Bank-System-For-0101\\BankSystem\\Client.cs",
               "RelativeToolTip": "Client.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-28T11:46:07.214Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 7,
               "Title": "MainWindow.xaml",
               "DocumentMoniker": "D:\\CSH\\Bank-System-For-0101\\BankSystem\\MainWindow.xaml",
               "RelativeDocumentMoniker": "MainWindow.xaml",
@@ -83,12 +131,12 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 6,
               "Title": "MainWindow.xaml.cs",
               "DocumentMoniker": "D:\\CSH\\Bank-System-For-0101\\BankSystem\\MainWindow.xaml.cs",
               "RelativeDocumentMoniker": "MainWindow.xaml.cs",
-              "ToolTip": "D:\\CSH\\Bank-System-For-0101\\BankSystem\\MainWindow.xaml.cs*",
-              "RelativeToolTip": "MainWindow.xaml.cs*",
+              "ToolTip": "D:\\CSH\\Bank-System-For-0101\\BankSystem\\MainWindow.xaml.cs",
+              "RelativeToolTip": "MainWindow.xaml.cs",
               "ViewState": "AgIAAAwAAAAAAAAAAAAqwB4AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-28T11:44:47.011Z",
