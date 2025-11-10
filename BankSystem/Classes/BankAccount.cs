@@ -81,7 +81,7 @@ namespace BankSystem
                 return false;
             }
 
-            if (this.client == Destination.client)
+            if (this.client == Destination.client || Destination.accountNumber == 0 || this.accountNumber == 0)
             {
                 return false;
             }

@@ -61,6 +61,8 @@ namespace BankSystem {
         [System.Diagnostics.DebuggerNonUserCodeAttribute()]
         [System.CodeDom.Compiler.GeneratedCodeAttribute("PresentationBuildTasks", "4.0.0.0")]
         public static void Main() {
+            SplashScreen splashScreen = new SplashScreen("resources/dataset-card.jpg");
+            splashScreen.Show(true);
             BankSystem.App app = new BankSystem.App();
             app.InitializeComponent();
             app.Run();
