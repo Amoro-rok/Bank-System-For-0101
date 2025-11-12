@@ -13,7 +13,7 @@ namespace BankSystem
         [DataMember]
         public string fullName { get; set; }
         [DataMember]
-        public string passport { get; set; }
+        public int passport { get; set; }
         [DataMember]
         public DateTime birthday { get; set; }
 
@@ -26,11 +26,11 @@ namespace BankSystem
         public Client()
         {
             fullName = string.Empty;
-            passport = string.Empty;
+            passport = 0;
             birthday = DateTime.MinValue;
         }
 
-        public Client(string fullName, string passport, DateTime birthday)
+        public Client(string fullName, int passport, DateTime birthday)
         {
             this.fullName = fullName;
             this.passport = passport;

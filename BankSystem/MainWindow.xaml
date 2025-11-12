@@ -5,7 +5,8 @@
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         xmlns:local="clr-namespace:BankSystem"
         mc:Ignorable="d"
-        Title="Главное меню приложения" Height="800" Width="950" Background="LightYellow">
+        Title="Главное меню приложения" Height="800" Width="950" Background="LightYellow"
+        WindowStartupLocation="CenterScreen">
     <Window.Resources>
         <Style TargetType="TextBlock">
             <Setter Property="FontFamily" Value="Comic Sans MS"/>
@@ -65,7 +66,7 @@
         </Grid>
 
         <Grid Grid.Row="2" Background="Yellow">
-            <TextBlock Text="Банковское приложение" VerticalAlignment="Top" FontSize="36"/>
+            <TextBlock Text="Банковское приложение" VerticalAlignment="Top" FontSize="32"/>
         </Grid>
     </Grid>
 </Window>

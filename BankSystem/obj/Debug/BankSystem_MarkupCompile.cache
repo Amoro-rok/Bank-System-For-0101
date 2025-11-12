@@ -4,17 +4,17 @@
 winexe
 C#
 .cs
-D:\CSH\Bank-System-For-0101\BankSystem\obj\Debug\
+D:\Новая папка\Bank-System-For-0101\BankSystem\obj\Debug\
 BankSystem
 none
 false
 DEBUG;TRACE
-D:\CSH\Bank-System-For-0101\BankSystem\App.xaml
-21941711639
+D:\Новая папка\Bank-System-For-0101\BankSystem\App.xaml
+6-2051156480
 
-9299399348
+131316217591
 14-663906356
-MainWindow.xaml;View\ClientWindow.xaml;
+MainWindow.xaml;View\AddClient.xaml;View\Autorization.xaml;View\ClientWindow.xaml;View\Employee.xaml;View\SysAdmin.xaml;
 resources\dataset-card.jpg
 False
 

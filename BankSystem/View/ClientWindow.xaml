@@ -5,7 +5,8 @@
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         xmlns:local="clr-namespace:BankSystem.View"
         mc:Ignorable="d"
-        Title="ClientWindow" Height="800" Width="950" Background="LightYellow">
+        Title="Окно клиента" Height="800" Width="950" Background="LightYellow"
+        WindowStartupLocation="CenterScreen">
     <Window.Resources>
         <Style TargetType="TextBlock">
             <Setter Property="FontFamily" Value="Comic Sans MS"/>
@@ -77,18 +78,18 @@
             </StackPanel>
 
             <Button Content="Номер счёта:" Grid.Column="0" Grid.Row="1" Click="ShowAcc"/>
-            <TextBox x:Name="EnterAccNumber" Grid.Column="1" Grid.Row="1" Margin="0, 0, 100, 0" TextChanged="accnumchanged"/>
+            <TextBox x:Name="EnterAccNumber" Grid.Column="1" Grid.Row="1" Margin="0, 0, 100, 0" TextChanged="accnumchanged" PreviewTextInput="numinpt" PreviewKeyDown="numkdwn"/>
 
             <Button x:Name="MoneyAddbtn" Content="Пополнить" Grid.Column="0" Grid.Row="2" Margin="100, 0, 100, 0" Click="MoneyAddbtn_Click"/>
-            <TextBox x:Name="EnterAccAdd" Grid.Column="1" Grid.Row="2" Margin="0, 0, 100, 0"/>
+            <TextBox x:Name="EnterAccAdd" Grid.Column="1" Grid.Row="2" Margin="0, 0, 100, 0" PreviewTextInput="moneyinpt" PreviewKeyDown="moneykdwn"/>
 
             <Button x:Name="MoneySubbtn" Content="Снять" Grid.Column="0" Grid.Row="3" Click="MoneySubbtn_Click"/>
-            <TextBox x:Name="EnterAccSub" Grid.Column="1" Grid.Row="3" Margin="0, 0, 100, 0"/>
+            <TextBox x:Name="EnterAccSub" Grid.Column="1" Grid.Row="3" Margin="0, 0, 100, 0" PreviewTextInput="moneyinpt" PreviewKeyDown="moneykdwn"/>
 
             <TextBlock Text="Введите номер счёта для перевода:" Grid.Column="0" Grid.Row="4" TextWrapping="Wrap"/>
-            <TextBox x:Name="EnterAccTransferNum" Grid.Column="1" Grid.Row="4" Margin="0, 0, 100, 0"/>
+            <TextBox x:Name="EnterAccTransferNum" Grid.Column="1" Grid.Row="4" Margin="0, 0, 100, 0" PreviewTextInput="numinpt" PreviewKeyDown="numkdwn"/>
             <TextBlock Text="Введите количество денег:" Grid.Column="0" Grid.Row="5"/>
-            <TextBox x:Name="EnterAccTransferMoney" Grid.Column="1" Grid.Row="5" Margin="0, 0, 100, 0"/>
+            <TextBox x:Name="EnterAccTransferMoney" Grid.Column="1" Grid.Row="5" Margin="0, 0, 100, 0" PreviewTextInput="moneyinpt" PreviewKeyDown="moneykdwn"/>
             <Button x:Name="Transferbtn" Grid.Row="6" Grid.ColumnSpan="2" Content="Перевести" Margin="300, 0, 300 ,0" Click="Transferbtn_Click"/>
         </Grid>
 

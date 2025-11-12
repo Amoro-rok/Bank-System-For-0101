@@ -31,3 +31,28 @@ D:\CSH\Bank-System-For-0101\BankSystem\obj\Debug\BankSystem.csproj.CoreCompileIn
 D:\CSH\Bank-System-For-0101\BankSystem\obj\Debug\BankSystem.exe
 D:\CSH\Bank-System-For-0101\BankSystem\obj\Debug\BankSystem.pdb
 D:\CSH\Bank-System-For-0101\BankSystem\obj\Debug\BankSystem.exe.config
+D:\Новая папка\Bank-System-For-0101\BankSystem\obj\Debug\BankSystem.csproj.AssemblyReference.cache
+D:\Новая папка\Bank-System-For-0101\BankSystem\obj\Debug\MainWindow.g.cs
+D:\Новая папка\Bank-System-For-0101\BankSystem\obj\Debug\View\Autorization.g.cs
+D:\Новая папка\Bank-System-For-0101\BankSystem\obj\Debug\View\ClientWindow.g.cs
+D:\Новая папка\Bank-System-For-0101\BankSystem\obj\Debug\View\Employee.g.cs
+D:\Новая папка\Bank-System-For-0101\BankSystem\obj\Debug\View\SysAdmin.g.cs
+D:\Новая папка\Bank-System-For-0101\BankSystem\obj\Debug\App.g.cs
+D:\Новая папка\Bank-System-For-0101\BankSystem\obj\Debug\BankSystem_MarkupCompile.cache
+D:\Новая папка\Bank-System-For-0101\BankSystem\obj\Debug\BankSystem_MarkupCompile.lref
+D:\Новая папка\Bank-System-For-0101\BankSystem\obj\Debug\BankSystem.exe
+D:\Новая папка\Bank-System-For-0101\BankSystem\obj\Debug\BankSystem.pdb
+D:\Новая папка\Bank-System-For-0101\BankSystem\bin\Debug\BankSystem.exe.config
+D:\Новая папка\Bank-System-For-0101\BankSystem\bin\Debug\BankSystem.exe
+D:\Новая папка\Bank-System-For-0101\BankSystem\bin\Debug\BankSystem.pdb
+D:\Новая папка\Bank-System-For-0101\BankSystem\obj\Debug\MainWindow.baml
+D:\Новая папка\Bank-System-For-0101\BankSystem\obj\Debug\View\ClientWindow.baml
+D:\Новая папка\Bank-System-For-0101\BankSystem\obj\Debug\View\Autorization.baml
+D:\Новая папка\Bank-System-For-0101\BankSystem\obj\Debug\View\Employee.baml
+D:\Новая папка\Bank-System-For-0101\BankSystem\obj\Debug\View\SysAdmin.baml
+D:\Новая папка\Bank-System-For-0101\BankSystem\obj\Debug\BankSystem.g.resources
+D:\Новая папка\Bank-System-For-0101\BankSystem\obj\Debug\BankSystem.Properties.Resources.resources
+D:\Новая папка\Bank-System-For-0101\BankSystem\obj\Debug\BankSystem.csproj.GenerateResource.cache
+D:\Новая папка\Bank-System-For-0101\BankSystem\obj\Debug\BankSystem.csproj.CoreCompileInputs.cache
+D:\Новая папка\Bank-System-For-0101\BankSystem\obj\Debug\View\AddClient.g.cs
+D:\Новая папка\Bank-System-For-0101\BankSystem\obj\Debug\View\AddClient.baml

@@ -14,6 +14,7 @@ using System.Windows.Shapes;
 using System.Runtime.Serialization;
 using System.Runtime.Serialization.Json;
 using System.IO;
+using System.Text.RegularExpressions;
 
 
 namespace BankSystem.View
@@ -34,7 +35,7 @@ namespace BankSystem.View
         private void getListOfAccs()
         {
             DataContractJsonSerializer jsonFormatter = new DataContractJsonSerializer(typeof(List<BankAccount>));
-            FileStream fs = new FileStream("clients.json", FileMode.Open);
+            FileStream fs = new FileStream(Environment.CurrentDirectory + @"\clients.json", FileMode.Open);
             accounts = (List<BankAccount>)jsonFormatter.ReadObject(fs);
             fs.Close();
         }
@@ -49,7 +50,7 @@ namespace BankSystem.View
         private void Save()
         {
             DataContractJsonSerializer jsonFormatter = new DataContractJsonSerializer(typeof(List<BankAccount>));
-            FileStream fs = new FileStream("clients.json", FileMode.Create);
+            FileStream fs = new FileStream(Environment.CurrentDirectory + @"\clients.json", FileMode.Create);
             jsonFormatter.WriteObject(fs, accounts);
             fs.Close();
         }
@@ -84,6 +85,7 @@ namespace BankSystem.View
 
         private void MoneyAddbtn_Click(object sender, RoutedEventArgs e)
         {
+            if (account == null) { MessageBox.Show("Счёт не выбран", "Ошибка", MessageBoxButton.OK, MessageBoxImage.Error); return; }
             if (EnterAccAdd.Text.Equals(string.Empty))
             {
                 MessageBox.Show("Введите количество денег.", Title = "Ошибка", MessageBoxButton.OK);
@@ -99,6 +101,7 @@ namespace BankSystem.View
 
         private void MoneySubbtn_Click(object sender, RoutedEventArgs e)
         {
+            if (account == null) { MessageBox.Show("Счёт не выбран", "Ошибка", MessageBoxButton.OK, MessageBoxImage.Error); return; }
             if (EnterAccSub.Text.Equals(string.Empty))
             {
                 MessageBox.Show("Введите количество денег.", Title = "Ошибка", MessageBoxButton.OK);
@@ -114,6 +117,8 @@ namespace BankSystem.View
 
         private void Transferbtn_Click(object sender, RoutedEventArgs e)
         {
+            if (account == null) { MessageBox.Show("Счёт не выбран", "Ошибка", MessageBoxButton.OK, MessageBoxImage.Error); return; }
+
             if (EnterAccTransferNum.Text.Equals(string.Empty))
             {
                 MessageBox.Show("Введите номер счёта.", Title = "Ошибка", MessageBoxButton.OK);
@@ -130,6 +135,38 @@ namespace BankSystem.View
                 return;
             }
             Save();
+        }
+
+        private void numinpt(object sender, TextCompositionEventArgs e)
+        {
+            e.Handled = !Regex.IsMatch(e.Text, "^[0-9]+$");
+        }
+
+        private void numkdwn(object sender, KeyEventArgs e)
+        {
+            if (e.Key == Key.Space) e.Handled = true;
+            if (e.Key == Key.V && Keyboard.Modifiers == ModifierKeys.Control)
+            {
+                string clipboardText = Clipboard.GetText();
+                if (!Regex.IsMatch(clipboardText, "^[0-9]+$"))
+                    e.Handled = true;
+            }
+        }
+
+        private void moneyinpt(object sender, TextCompositionEventArgs e)
+        {
+            e.Handled = !Regex.IsMatch(e.Text, "^[0-9]+(,[0-9]+)?$");
+        }
+
+        private void moneykdwn(object sender, KeyEventArgs e)
+        {
+            if (e.Key == Key.Space) e.Handled = true;
+            if (e.Key == Key.V && Keyboard.Modifiers == ModifierKeys.Control)
+            {
+                string clipboardText = Clipboard.GetText();
+                if (!Regex.IsMatch(clipboardText, "^[0-9]+(,[0-9]+)?$"))
+                    e.Handled = true;
+            }
         }
     }
 }

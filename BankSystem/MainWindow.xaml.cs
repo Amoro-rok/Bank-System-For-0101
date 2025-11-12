@@ -25,7 +25,6 @@ namespace BankSystem
         public MainWindow()
         {
             InitializeComponent();
-            
         }
 
         private void ExitButton_Click(object sender, RoutedEventArgs e)
@@ -43,12 +42,18 @@ namespace BankSystem
 
         private void Employee_btn_Click(object sender, RoutedEventArgs e)
         {
-
+            View.Autorization autorization = new View.Autorization("employee");
+            this.Hide();
+            autorization.ShowDialog();
+            this.Show();
         }
 
         private void SysAdmin_btn_Click(object sender, RoutedEventArgs e)
         {
-
+            View.Autorization autorization = new View.Autorization("sysadmin");
+            this.Hide();
+            autorization.ShowDialog();
+            this.Show();
         }
     }
 }

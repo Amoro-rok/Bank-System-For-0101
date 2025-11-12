@@ -38,13 +38,9 @@ namespace BankSystem
             }
         }
 
-        public string GetPassNum()
-        {
-            return this.client.passport;
-        }
-
         public bool AddMoney(double money)
         {
+            changeStatus();
             if (this.status == Status.закрыт) return false;
             this.money += money;
             return true;
@@ -52,6 +48,7 @@ namespace BankSystem
 
         public bool SubstractMoney(double money)
         {
+            changeStatus();
             if (this.status != Status.открыт || this.money < money) return false;
             this.money -= money;
             return true;
@@ -76,6 +73,8 @@ namespace BankSystem
 
         public bool Transfer(double amount, BankAccount Destination)
         {
+            changeStatus();
+            Destination.changeStatus();
             if (this.status != Status.открыт || Destination.status != Status.открыт)
             {
                 return false;
@@ -97,8 +96,9 @@ namespace BankSystem
 
         public string OutAccount()
         {
-            return $"Номер счёта: {this.accountNumber}\nДата открытия счёта: {this.accountCreate}\n{this.client.OutClient()}\n" +
-                $"Количество денег: {this.money}\nСрок вклада: {this.depositTerm}\nДата закрытия счёта: {depositEnd()}\n" +
+            changeStatus();
+            return $"Номер счёта: {this.accountNumber}\nДата открытия счёта: {this.accountCreate.ToShortDateString()}\n{this.client.OutClient()}\n" +
+                $"Количество денег: {this.money}\nСрок вклада: {this.depositTerm}\nДата закрытия счёта: {depositEnd().ToShortDateString()}\n" +
                 $"Счёт закроется через: {(int)(depositEnd()-DateTime.Now).TotalDays} дней\nСтатус счёта: {this.status}\n";
         }
         public BankAccount()
@@ -111,7 +111,7 @@ namespace BankSystem
             changeStatus();
         }
 
-        public BankAccount(int accountNumber, DateTime accountCreate, string fullName, string passport, DateTime birthday, double money, int depositTerm)
+        public BankAccount(int accountNumber, DateTime accountCreate, string fullName, int passport, DateTime birthday, double money, int depositTerm)
         {
             this.accountNumber = accountNumber;
             this.accountCreate = accountCreate;
