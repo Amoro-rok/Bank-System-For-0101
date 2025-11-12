@@ -1,4 +1,5 @@
-﻿using System;
+﻿using BankSystem.Classes;
+using System;
 using System.Collections.Generic;
 using System.IO;
 using System.Linq;
@@ -22,13 +23,13 @@ namespace BankSystem.View
     /// </summary>
     public partial class AddClient : Window
     {
-        List<BankAccount> accounts;
+        ListOfAccounts accounts = new ListOfAccounts();
 
         public AddClient()
         {
             InitializeComponent();
 
-            getListOfAccs();
+            accounts.getListOfAccs();
         }
 
         private void Registerbtn_Click(object sender, RoutedEventArgs e)
@@ -48,7 +49,7 @@ namespace BankSystem.View
                 }
             }
 
-            if (FindAcc(Convert.ToInt32(EnterAccNumber.Text)) != null)
+            if (accounts.FindAcc(Convert.ToInt32(EnterAccNumber.Text)) != null)
             {
                 MessageBox.Show("Счёт с таким номером уже существует.", "Ошибка ввода", MessageBoxButton.OK, MessageBoxImage.Error);
                 return;
@@ -61,33 +62,11 @@ namespace BankSystem.View
             }
 
             if (MessageBox.Show("Вы уверены, что хотите добавить счёт?", "Подтверждение", MessageBoxButton.YesNo, MessageBoxImage.Question).Equals(MessageBoxResult.Yes))
-                accounts.Add(new BankAccount(Convert.ToInt32(EnterAccNumber.Text), EnterAccDate.SelectedDate.Value, EnterAccName.Text, EnterAccPass.Text, 
-                EnterAccBday.SelectedDate.Value, Convert.ToDouble(EnterAccMoney.Text), Convert.ToInt32(EnterAccDepTerm.Text)));
+                accounts.Add(Convert.ToInt32(EnterAccNumber.Text), EnterAccDate.SelectedDate.Value, EnterAccName.Text, EnterAccPass.Text, 
+                EnterAccBday.SelectedDate.Value, Convert.ToDouble(EnterAccMoney.Text), Convert.ToInt32(EnterAccDepTerm.Text));
             MessageBox.Show($"Пользователь успешно добавлен!", "Уведомление", MessageBoxButton.OK, MessageBoxImage.Information);
-            Save();
+            accounts.Save();
             this.Close();
-        }
-
-        private void getListOfAccs()
-        {
-            DataContractJsonSerializer jsonFormatter = new DataContractJsonSerializer(typeof(List<BankAccount>));
-            FileStream fs = new FileStream(Environment.CurrentDirectory + @"\clients.json", FileMode.Open);
-            accounts = (List<BankAccount>)jsonFormatter.ReadObject(fs);
-            fs.Close();
-        }
-
-        private BankAccount FindAcc(int id)
-        {
-            BankAccount acc = accounts.FirstOrDefault(p => p.accountNumber == id);
-            return acc;
-        }
-
-        private void Save()
-        {
-            DataContractJsonSerializer jsonFormatter = new DataContractJsonSerializer(typeof(List<BankAccount>));
-            FileStream fs = new FileStream(Environment.CurrentDirectory + @"\clients.json", FileMode.Create);
-            jsonFormatter.WriteObject(fs, accounts);
-            fs.Close();
         }
 
         private void numinpt(object sender, TextCompositionEventArgs e)

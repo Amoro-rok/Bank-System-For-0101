@@ -1,4 +1,5 @@
-﻿using System;
+﻿using BankSystem.Classes;
+using System;
 using System.Collections.Generic;
 using System.IO;
 using System.Linq;
@@ -22,42 +23,19 @@ namespace BankSystem.View
     /// </summary>
     public partial class Employee : Window
     {
-        List<BankAccount> accounts;
+        ListOfAccounts accounts = new ListOfAccounts();
         BankAccount account;
 
         public Employee()
         {
             InitializeComponent();
 
-            getListOfAccs();
+            accounts.getListOfAccs();
         }
 
         private void ExitButton_Click(object sender, RoutedEventArgs e)
         {
             this.Close();
-        }
-
-        private void getListOfAccs()
-        {
-            DataContractJsonSerializer jsonFormatter = new DataContractJsonSerializer(typeof(List<BankAccount>));
-            FileStream fs = new FileStream(Environment.CurrentDirectory+@"\clients.json", FileMode.Open);
-            accounts = (List<BankAccount>)jsonFormatter.ReadObject(fs);
-            fs.Close();
-        }
-
-        private BankAccount FindAcc(int id)
-        {
-            BankAccount acc = accounts.FirstOrDefault(p => p.accountNumber == id);
-            if (acc == null) { MessageBox.Show("Неверный номер счёта.", Title = "Ошибка", MessageBoxButton.OK); return null; }
-            return acc;
-        }
-
-        private void Save()
-        {
-            DataContractJsonSerializer jsonFormatter = new DataContractJsonSerializer(typeof(List<BankAccount>));
-            FileStream fs = new FileStream(Environment.CurrentDirectory + @"\clients.json", FileMode.Create);
-            jsonFormatter.WriteObject(fs, accounts);
-            fs.Close();
         }
 
         private bool accfound = false;
@@ -66,14 +44,14 @@ namespace BankSystem.View
         {
             numchanged = true;
 
-            Save();
+            accounts.Save();
         }
 
         private void ShowAcc(object sender, RoutedEventArgs e)
         {
             if (!accfound || numchanged)
             {
-                account = FindAcc(Convert.ToInt32(EnterAccNumber.Text));
+                account = accounts.FindAcc(Convert.ToInt32(EnterAccNumber.Text));
                 if (account == null) return;
                 numchanged = false;
                 accfound = true;
@@ -87,14 +65,14 @@ namespace BankSystem.View
         {
             if (account == null) { MessageBox.Show("Счёт не выбран", "Ошибка", MessageBoxButton.OK, MessageBoxImage.Error); return; }
             if (MessageBox.Show("Вы уверены, что хотите обнулить счёт?", "Подтверждение", MessageBoxButton.YesNo, MessageBoxImage.Question).Equals(MessageBoxResult.Yes)) account.ResetAccount();
-            Save();
+            accounts.Save();
         }
 
         private void BankruptAccbtn_Click(object sender, RoutedEventArgs e)
         {
             if (account == null) { MessageBox.Show("Счёт не выбран", "Ошибка", MessageBoxButton.OK, MessageBoxImage.Error); return; }
             if (MessageBox.Show("Вы уверены, что хотите объявить владельца счёта банкротом?", "Подтверждение", MessageBoxButton.YesNo, MessageBoxImage.Question).Equals(MessageBoxResult.Yes)) account.BankruptAccount();
-            Save();
+            accounts.Save();
         }
 
         private void numinpt(object sender, TextCompositionEventArgs e)
