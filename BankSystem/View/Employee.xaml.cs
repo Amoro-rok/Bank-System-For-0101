@@ -48,7 +48,7 @@ namespace BankSystem.View
         private BankAccount FindAcc(int id)
         {
             BankAccount acc = accounts.FirstOrDefault(p => p.accountNumber == id);
-            if (acc == null) { MessageBox.Show("Неверный номер счёта.", Title = "Ошибка", MessageBoxButton.OK); return new BankAccount(); }
+            if (acc == null) { MessageBox.Show("Неверный номер счёта.", Title = "Ошибка", MessageBoxButton.OK); return null; }
             return acc;
         }
 

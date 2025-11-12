@@ -61,12 +61,10 @@ namespace BankSystem.View
             }
 
             if (MessageBox.Show("Вы уверены, что хотите добавить счёт?", "Подтверждение", MessageBoxButton.YesNo, MessageBoxImage.Question).Equals(MessageBoxResult.Yes))
-                accounts.Add(new BankAccount(Convert.ToInt32(EnterAccNumber.Text), EnterAccDate.SelectedDate.Value, EnterAccName.Text, Convert.ToInt32(EnterAccPass.Text), 
+                accounts.Add(new BankAccount(Convert.ToInt32(EnterAccNumber.Text), EnterAccDate.SelectedDate.Value, EnterAccName.Text, EnterAccPass.Text, 
                 EnterAccBday.SelectedDate.Value, Convert.ToDouble(EnterAccMoney.Text), Convert.ToInt32(EnterAccDepTerm.Text)));
             MessageBox.Show($"Пользователь успешно добавлен!", "Уведомление", MessageBoxButton.OK, MessageBoxImage.Information);
             Save();
-            View.SysAdmin sysAdmin = new View.SysAdmin();
-            sysAdmin.Show();
             this.Close();
         }
 
@@ -141,8 +139,6 @@ namespace BankSystem.View
 
         private void ExitButton_Click(object sender, RoutedEventArgs e)
         {
-            View.SysAdmin sysAdmin = new View.SysAdmin();
-            sysAdmin.Show();
             this.Close();
         }
     }

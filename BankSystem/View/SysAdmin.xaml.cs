@@ -36,6 +36,8 @@ namespace BankSystem.View
 
         private void ExitButton_Click(object sender, RoutedEventArgs e)
         {
+            MainWindow mainWindow = new MainWindow();
+            mainWindow.Show();
             this.Close();
         }
 
@@ -50,7 +52,7 @@ namespace BankSystem.View
         private BankAccount FindAcc(int id)
         {
             BankAccount acc = accounts.FirstOrDefault(p => p.accountNumber == id);
-            if (acc == null) { MessageBox.Show("Неверный номер счёта.", Title = "Ошибка", MessageBoxButton.OK); return new BankAccount(); }
+            if (acc == null) { MessageBox.Show("Неверный номер счёта.", Title = "Ошибка", MessageBoxButton.OK); return null; }
             return acc;
         }
 
@@ -90,12 +92,16 @@ namespace BankSystem.View
             View.AddClient addClient = new View.AddClient();
             this.Hide();
             addClient.ShowDialog();
-            this.Close();
+            this.Show();
+            getListOfAccs();
         }
 
         private void DelAccbtn_Click(object sender, RoutedEventArgs e)
         {
-
+            if (EnterAccNumber.Text.Equals(string.Empty)) { MessageBox.Show("Введите номер счёта", "Ошибка", MessageBoxButton.OK, MessageBoxImage.Error); }
+            if (MessageBox.Show("Вы уверены, что хотите объявить владельца счёта банкротом?", "Подтверждение", MessageBoxButton.YesNo, MessageBoxImage.Question).Equals(MessageBoxResult.Yes)) accounts.Remove(account);
+            numchanged = true;
+            Save();
         }
 
         private void numinpt(object sender, TextCompositionEventArgs e)

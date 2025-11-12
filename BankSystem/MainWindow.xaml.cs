@@ -51,9 +51,8 @@ namespace BankSystem
         private void SysAdmin_btn_Click(object sender, RoutedEventArgs e)
         {
             View.Autorization autorization = new View.Autorization("sysadmin");
-            this.Hide();
-            autorization.ShowDialog();
-            this.Show();
+            autorization.Show();
+            this.Close();
         }
     }
 }

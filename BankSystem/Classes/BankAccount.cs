@@ -111,7 +111,7 @@ namespace BankSystem
             changeStatus();
         }
 
-        public BankAccount(int accountNumber, DateTime accountCreate, string fullName, int passport, DateTime birthday, double money, int depositTerm)
+        public BankAccount(int accountNumber, DateTime accountCreate, string fullName, string passport, DateTime birthday, double money, int depositTerm)
         {
             this.accountNumber = accountNumber;
             this.accountCreate = accountCreate;
